@@ -1,3 +1,6 @@
+
+This project is based on RT-Thread, it is not the official RT-Thread repository.
+
 <p align="center">
 <img src="documentation/figures/logo.png" width="60%" >
 </p>
